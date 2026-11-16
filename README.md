@@ -15,12 +15,12 @@ changing lanes, jumping barricades and sliding under spiked beams while the spee
 
 ## Play it
 
-- **In your browser:** [trysac.github.io/Template-3D-Endless-Runner](https://trysac.github.io/Template-3D-Endless-Runner/)
+- **In your browser:** [trysac.github.io/g011-gauntlet-run](https://trysac.github.io/g011-gauntlet-run/)
 - **On itch.io:** [trysac.itch.io/gauntlet-run](https://trysac.itch.io/gauntlet-run)
 - **Get the code:** fork this repository, or clone it:
 
   ```bash
-  git clone https://github.com/Trysac/Template-3D-Endless-Runner.git
+  git clone https://github.com/Trysac/g011-gauntlet-run.git
   ```
 
 ## Run it
